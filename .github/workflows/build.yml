@@ -14,7 +14,7 @@ jobs:
       - name: Build APK
         run: |
           [ -f OpuSCrafter.zip ] && unzip -q -o OpuSCrafter.zip
-          cd ProjectOpus
+          cd OpuSCrafter
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon --stacktrace
       - uses: actions/upload-artifact@v4
